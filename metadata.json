@@ -1,0 +1,6 @@
+{
+  "name": "Karsa Living",
+  "description": "Architectural furniture marketplace with real-time cloud inventory, shopping cart, payment proof verification, and live admin operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
